@@ -11,23 +11,23 @@ A placement notice changes on its way to a student. Which records would explain 
 
 | Lesson | Question to investigate |
 | --- | --- |
-| [01 · Permission & scope](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#permission) | Can we test the placement portal? |
+| [01 · Permission & scope](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#permission) | May we review this placement log? |
 | [02 · Networks & TCP/IP](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#layers) | What changes as a message travels? |
 | [03 · TCP & acknowledgements](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#ack) | What does the acknowledgement prove? |
 | [04 · IPv4 & subnetting](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#subnet) | Is the portal on our local subnet? |
-| [05 · Routing decisions](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#routes) | Which route wins when several match? |
-| [06 · IPv6 addresses](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#ipv6) | Can two IPv6 spellings name the same host? |
+| [05 · Routing decisions](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#routes) | Which route will the campus router choose? |
+| [06 · IPv6 addresses](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#ipv6) | Do these IPv6 spellings represent the same address? |
 
 ## [Unit II · Vulnerability assessment](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#source-trail)
 
 | Lesson | Question to investigate |
 | --- | --- |
-| [07 · Information gathering](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#source-trail) | Do two matching posts count as two sources? |
+| [07 · Information gathering](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#source-trail) | Do two matching messages count as two sources? |
 | [08 · Asset ownership](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#asset-identity) | Which portal is covered by the permission? |
-| [09 · Nmap observations](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#service-states) | What does a service state actually establish? |
-| [10 · Nessus findings](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#finding-weight) | Does a high severity score set the work order? |
-| [11 · System hacking evidence](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#host-change) | Was this host permission change authorised? |
-| [12 · Remediation and retest](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#retest) | Can the office close the finding now? |
+| [09 · Nmap observations](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#service-states) | What can a saved service report establish? |
+| [10 · Nessus findings](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#finding-weight) | Does high severity decide what gets fixed first? |
+| [11 · System hacking evidence](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#host-change) | Does the host record agree with Ticket 41? |
+| [12 · Remediation and retest](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#retest) | Can the Office close display finding D3? |
 
 ## [Unit III · Cryptography & trust](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#visibility)
 
@@ -53,6 +53,6 @@ A placement notice changes on its way to a student. Which records would explain 
 
 ## How to use the lab
 
-Choose **Play**. When the lab pauses, predict what happens next. Press **Step** to reveal one event. Select **Keep step** and change the scenario to compare the same moment in two cases. Open **Evidence** to separate what you observed from what remains uncertain. Press **P** for presentation view.
+Open **Start here** for the situation and its key terms. The second tab holds the interactive scenarios. The third compares their evidence. Finish with the [Case conference](https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/#kali-automation/4/1/1) in Lesson 24. Choose **Play**. When the lab pauses, predict what happens next. Press **Step** to reveal one event. Select **Keep step** and change the scenario to compare the same moment in two cases. Open **Evidence** to separate what you observed from what remains uncertain. Press **P** for presentation view.
 
 The lab uses synthetic records. Product views illustrate saved examples and never run tools against external systems. The browser can verify the classroom examples in lessons 15–17 locally. Quick check sends the case identifier and selected choice to the course feedback service. No sign-in is required.
