@@ -279,7 +279,7 @@ $('inspect').onclick=()=>{
 const slideLinks=()=>{
  if(i>=6)return '';
  const entries=[[[76,'Permissions and scope · 76–79']],[[13,'Layers and encapsulation · 13–22'],[10,'Journey of a message · 10–18',true]],[[40,'TCP and acknowledgements · 40–43']],[[27,'IPv4 masks · 27–30'],[33,'Subnetting · 33–36']],[[51,'Routing and prefix matching · 51–53']],[[63,'IPv6 notation · 63–65']]][i];
- return '<h3>Unit I · Related slides</h3>'+entries.map(([page,title,short])=>'<p><a target="_blank" rel="noopener" href="https://rajeshbabu-rejo.github.io/ethical-hacking-visualizer/slides/Unit-I-'+(short?'Journey-of-a-Message':'Networking-Foundations')+'.pdf#page='+page+'">'+esc(title)+'</a></p>').join('');
+ return '<h3>Unit I · Related slides</h3>'+entries.map(([page,title,short])=>'<p><a target="_blank" rel="noopener" href="./slides/Unit-I-'+(short?'Journey-of-a-Message':'Networking-Foundations')+'.pdf#page='+page+'">'+esc(title)+'</a></p>').join('');
 };
 $('how').onclick=()=>pop('How it works · '+lab.nav,
  para('Why this matters',lab.opening.seq[0].say)+para('How to read the evidence',lab.opening.seq[2].say)+
